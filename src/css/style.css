@@ -1,0 +1,49 @@
+body {
+  font-family: "Inter", sans-serif;
+  color: #2b283a;
+  background-color: #ffffff;
+}
+
+.header {
+  background-color: #f55a5a;
+}
+
+.header h1 {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.travel-photo {
+  width: 126px;
+  height: 168px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-item {
+  border-bottom: 1px solid #f5f5f5;
+  padding-bottom: 20px;
+}
+
+.text-muted {
+  color: #918e9b !important;
+}
+
+a.text-muted:hover {
+  color: #f55a5a !important;
+}
+
+.location {
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .travel-photo {
+    width: 100%;
+    height: auto;
+  }
+
+  .header h1 {
+    font-size: 1rem;
+  }
+}
